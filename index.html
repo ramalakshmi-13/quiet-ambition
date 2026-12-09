@@ -24,7 +24,7 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 45px;
+  padding: 30px;
   text-align: center;
   position: relative;
 }
@@ -38,10 +38,13 @@ body {
 }
 
 .message {
-  font-size: clamp(30px, 8vw, 64px);
-  line-height: 1.35;
+  font-size: clamp(24px, 5.5vw, 44px);
+  line-height: 1.4;
   font-weight: bold;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  text-aligh: center;
   animation: appear 2s ease both;
 }
 
